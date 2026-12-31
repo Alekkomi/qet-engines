@@ -3,13 +3,17 @@
 
 Движки для симуляций квантовой телепортации энергии (QET) на гармонических и
 спиновых цепочках плюс быстрый точный пфаффиан (LTL-канонизация). Это продолжение
-симулятора Икеды из этого же репозитория: модель Хотты обобщена с двух кубитов
-до цепочек с точными проверками (свободные фермионы / BdG-ковариации).
+симулятора Икеды из соседнего репозитория
+[qet-ikeda-simulator](https://github.com/Alekkomi/qet-ikeda-simulator):
+модель Хотты обобщена с двух кубитов до цепочек с точными проверками
+(свободные фермионы / BdG-ковариации).
 
 Engines for simulations of Quantum Energy Teleportation (QET) on harmonic and spin
 chains, plus a fast exact Pfaffian (LTL canonization). This extends the Ikeda
-simulator of this repository beyond the two-qubit model to chain models with exact
-checks (free fermions / BdG covariances).
+simulator of the companion repository
+[qet-ikeda-simulator](https://github.com/Alekkomi/qet-ikeda-simulator)
+beyond the two-qubit model to chain models with exact checks (free fermions /
+BdG covariances).
 
 **QET — телепортация ЭНЕРГИИ, не материи.** Запутанность позволяет локально
 извлечь энергию из вакуума без прямого обмена сигналом между Алисой и Бобом.
@@ -103,15 +107,14 @@ at all sampled points.
 
 ## Запуск / Running
 
-Из корня распакованной папки / From the unzipped folder root:
+Из корня репозитория / From the repository root:
 
     python scripts/self_test.py
 
-## Структура (после заливки v6.0) / Layout (after the v6.0 upload)
+## Структура репозитория / Repository layout
 
-    qet-ikeda-simulator/
-    ├── qet_ikeda_ibm.py       # симулятор Икеды v1-v5 (SIM + IBM) / Ikeda simulator v1-v5 (SIM + IBM)
-    ├── engines/               # ← новые движки v6.0 / new v6.0 engines
+    qet-engines/
+    ├── engines/
     │   ├── engines_v8_spin.py # спиновая QET (TFIM) / spin QET (TFIM)
     │   ├── engines_v6.py      # гармоническая QET / harmonic QET
     │   └── pf_ltl.py          # точный пфаффиан (LTL) / exact Pfaffian (LTL)
@@ -119,6 +122,12 @@ at all sampled points.
     │   └── self_test.py       # эталонный прогон / benchmark run
     ├── LICENSE                # MIT
     └── README.md              # этот README / this README
+
+Симулятор Икеды (два кубита, SIM + IBM, v1–v5) — в соседнем репозитории
+[qet-ikeda-simulator](https://github.com/Alekkomi/qet-ikeda-simulator).
+
+The Ikeda simulator (two qubits, SIM + IBM, v1–v5) lives in the companion
+repository [qet-ikeda-simulator](https://github.com/Alekkomi/qet-ikeda-simulator).
 
 ## Ссылки / References
 
@@ -134,3 +143,4 @@ at all sampled points.
 ## License / Лицензия
 
 MIT — see LICENSE. / MIT — см. LICENSE.
+
